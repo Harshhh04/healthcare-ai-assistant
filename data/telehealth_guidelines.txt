@@ -1,0 +1,152 @@
+TELEHEALTH GUIDELINES — HEALTHBRIDGE MEDICAL CENTER
+Telehealth Services Department | Effective January 2025
+(This document contains synthetic educational content only. No real patient information is included.)
+
+=============================================================
+SECTION 1: OVERVIEW OF TELEHEALTH SERVICES
+=============================================================
+
+HealthBridge Medical Center offers secure, HIPAA-compliant telehealth services that allow you to consult with your provider from the comfort of your home. Our telehealth platform is designed to be simple, accessible, and effective for a wide range of medical needs.
+
+Telehealth appointments are available Monday–Saturday, 9:00 AM – 5:00 PM, with select evening slots available for established patients. Some providers also offer weekend telehealth appointments; availability varies.
+
+=============================================================
+SECTION 2: HOW TO JOIN A TELEHEALTH SESSION
+=============================================================
+
+Step 1 — Schedule Your Appointment:
+- Book your telehealth appointment via the Patient Portal at www.healthbridgeportal.example.com
+- Or call (555) 800-2400 and request a telehealth visit
+- You will receive a confirmation email with a unique session link
+
+Step 2 — Prepare Before Your Appointment:
+- Complete any pre-visit forms sent via the Patient Portal (at least 30 minutes before your appointment)
+- Gather your medication list, insurance card, and any recent health measurements (blood pressure, blood sugar, weight)
+- Ensure your device and internet connection are ready (see technical requirements below)
+- Find a quiet, private location with good lighting
+
+Step 3 — Join the Session:
+- Click the unique telehealth link sent in your confirmation email or SMS — 10–15 minutes before your appointment start time
+- You may be placed in a virtual waiting room until your provider is ready
+- The session will be conducted over secure video; audio-only is available if video is not feasible
+- A patient navigator or nurse may join the session briefly to complete intake
+
+Step 4 — After the Session:
+- Your provider will send visit notes, prescriptions, lab orders, or referrals electronically to your Patient Portal
+- Follow-up instructions will be communicated via the portal or by phone
+- Contact the nurse advice line at (555) 800-1100 if you have questions after your visit
+
+=============================================================
+SECTION 3: TECHNICAL REQUIREMENTS
+=============================================================
+
+3.1 DEVICE REQUIREMENTS
+- Computer: Windows 10 or later / macOS 10.14 or later, with a built-in or external webcam and microphone
+- Smartphone or Tablet: iPhone (iOS 13 or later) or Android (version 9 or later)
+- No special software download required — our telehealth platform works entirely in a web browser (Google Chrome or Safari recommended)
+
+3.2 INTERNET CONNECTION
+- Minimum required: 5 Mbps download and 2 Mbps upload speed
+- Recommended: 10+ Mbps for HD video quality
+- A stable Wi-Fi connection is strongly preferred over cellular data
+- Test your connection speed at www.speedtest.net before your appointment
+
+3.3 BROWSER REQUIREMENTS
+- Google Chrome (version 80 or later) — Recommended
+- Safari (version 13 or later) — Recommended for Apple devices
+- Mozilla Firefox (version 75 or later) — Supported
+- Microsoft Edge (Chromium-based, version 80 or later) — Supported
+- Internet Explorer — NOT supported
+
+3.4 TROUBLESHOOTING COMMON ISSUES
+- Camera/Microphone not working: Check your browser permissions (click the lock icon in the address bar → Camera/Microphone → Allow)
+- Session drops or freezes: Refresh the page or rejoin using the original link
+- Cannot find the session link: Check your spam/junk folder, or call (555) 800-2400 for a new link
+- Poor audio/video quality: Move closer to your Wi-Fi router, close other browser tabs and applications
+- Provider cannot hear you: Ensure your microphone is not muted in both the browser and on your device
+
+=============================================================
+SECTION 4: CONDITIONS SUITABLE FOR TELEHEALTH
+=============================================================
+
+4.1 CONDITIONS WELL-SUITED FOR TELEHEALTH
+Telehealth is appropriate for a wide range of medical concerns, including:
+
+Acute Minor Illnesses:
+- Cold, flu, cough, sore throat, sinus congestion
+- Mild urinary tract infection (in adults)
+- Pink eye (conjunctivitis)
+- Mild rashes or skin irritation (visible by camera)
+- Ear pain (for evaluation and guidance)
+
+Chronic Disease Management:
+- Hypertension (blood pressure management)
+- Type 2 Diabetes (routine monitoring, insulin adjustments)
+- Asthma and COPD (medication management, inhaler technique guidance)
+- Hypothyroidism and other thyroid conditions
+- High cholesterol management
+
+Mental Health:
+- Depression and anxiety follow-up
+- Stress and insomnia counseling
+- Medication management for stable mental health conditions
+- Therapy sessions (with licensed behavioral health providers)
+
+Other Appropriate Uses:
+- Prescription refills for established medications (see Medication Refill Policy)
+- Lab result review and interpretation
+- Post-discharge follow-up for stable patients
+- Second opinions and consultations
+
+4.2 CONDITIONS NOT APPROPRIATE FOR TELEHEALTH
+Do NOT use telehealth for the following — seek in-person or emergency care instead:
+- Chest pain, heart attack symptoms, or shortness of breath at rest
+- Stroke symptoms (sudden facial drooping, arm weakness, speech difficulty)
+- Severe allergic reactions or anaphylaxis
+- Severe abdominal pain
+- Uncontrolled bleeding or major trauma/injury
+- Broken bones or joint injuries requiring imaging
+- High fever (above 103°F) in adults or any fever in infants under 3 months
+- Mental health crises, suicidal ideation, or self-harm — Call 988 (Suicide & Crisis Lifeline) immediately
+
+=============================================================
+SECTION 5: HOW TO RESCHEDULE A TELEHEALTH APPOINTMENT
+=============================================================
+
+5.1 RESCHEDULING OPTIONS
+- Online: Log in to the Patient Portal → "My Appointments" → "Reschedule"
+- Phone: Call (555) 800-2400 at least 2 hours before your scheduled telehealth appointment
+- Mobile App: Open the HealthBridge app → "Appointments" → "Reschedule"
+
+5.2 CANCELLATION POLICY FOR TELEHEALTH
+- Telehealth appointments follow the same 24-hour cancellation policy as in-person visits
+- Late cancellations (less than 24 hours before) may result in a $25 fee
+- No-shows may result in a $50 no-show fee
+
+=============================================================
+SECTION 6: INSURANCE COVERAGE FOR TELEHEALTH
+=============================================================
+
+6.1 INSURANCE COVERAGE
+- Most major insurance plans now cover telehealth visits at the same rate as in-person visits
+- Your standard in-network co-pay applies for covered telehealth visits
+- Some plans may have separate telehealth co-pays — verify with your insurer
+
+6.2 MEDICARE AND MEDICAID COVERAGE
+- Medicare Part B covers telehealth visits for established patients (expanded coverage following federal policy updates)
+- Medicaid telehealth coverage varies by state — verify with your state Medicaid office
+- Medicare Advantage plans vary; check with your plan administrator
+
+6.3 SELF-PAY TELEHEALTH RATES
+- Primary care telehealth visit: $65
+- Specialist telehealth consultation: $95
+- Medication refill visit: $45
+- Mental health telehealth session (therapy): $80
+- Payment is due at time of service; we accept credit/debit, HSA, and FSA cards
+
+6.4 HOW TO VERIFY YOUR TELEHEALTH COVERAGE
+- Log in to your insurance portal or call the member services number on your insurance card
+- Ask specifically: "Is telehealth with HealthBridge Medical Center covered under my plan?"
+- Our billing team can also help verify: (555) 800-5500
+
+For telehealth scheduling and support, call (555) 800-2400 or visit www.healthbridgeportal.example.com.

@@ -1,0 +1,177 @@
+HIPAA GUIDELINES & PATIENT PRIVACY RIGHTS — HEALTHBRIDGE MEDICAL CENTER
+Privacy & Compliance Office | Effective January 2025
+(This document contains synthetic educational content only. No real patient information is included.)
+
+=============================================================
+SECTION 1: INTRODUCTION TO HIPAA
+=============================================================
+
+The Health Insurance Portability and Accountability Act (HIPAA), enacted by the U.S. Congress in 1996, establishes national standards to protect individuals' medical records and other personal health information (PHI). HIPAA gives patients important rights over their health information and sets limits on who can access, use, and disclose that information.
+
+HealthBridge Medical Center is fully committed to complying with all HIPAA requirements and protecting the privacy and security of our patients' health information.
+
+=============================================================
+SECTION 2: YOUR RIGHTS AS A PATIENT (HIPAA PRIVACY RIGHTS)
+=============================================================
+
+2.1 RIGHT TO ACCESS YOUR HEALTH INFORMATION
+- You have the right to inspect and obtain a copy of your medical records and other health information maintained by HealthBridge.
+- Requests are typically fulfilled within 30 days. An extension of up to 30 additional days may apply for complex requests.
+- Records may be provided in electronic or paper format. Electronic requests via the patient portal are typically fulfilled within 3–5 business days.
+- We may charge a reasonable fee for copies (typically $0.50–$1.00 per page, or a flat digital fee of $6.50).
+
+2.2 RIGHT TO AMEND YOUR HEALTH INFORMATION
+- If you believe information in your health record is incorrect or incomplete, you may request an amendment.
+- Submit an amendment request in writing to our Privacy Officer.
+- HealthBridge has 60 days to respond and may deny the request with a written explanation if the information is accurate and complete.
+
+2.3 RIGHT TO AN ACCOUNTING OF DISCLOSURES
+- You may request a list of disclosures made of your health information for purposes other than treatment, payment, or healthcare operations.
+- Accounting covers disclosures made in the past 6 years.
+- One accounting per 12-month period is provided free of charge.
+
+2.4 RIGHT TO REQUEST RESTRICTIONS
+- You may request that we restrict how we use or disclose your health information.
+- We are not always required to agree to your request, but we will inform you of our decision.
+- We ARE required to honor restrictions on disclosures to health plans for services you paid for in full out-of-pocket.
+
+2.5 RIGHT TO CONFIDENTIAL COMMUNICATIONS
+- You may request that we communicate with you in a specific way or at a specific location.
+- Example: You may ask that we only contact you by phone at a specific number, or that we send mail to an alternate address.
+- We will accommodate reasonable requests without requiring an explanation.
+
+2.6 RIGHT TO RECEIVE A NOTICE OF PRIVACY PRACTICES
+- Upon first contact, you will receive our Notice of Privacy Practices, which explains how we use and disclose your health information.
+- The notice is also available on our website at www.healthbridgeportal.example.com/privacy.
+
+2.7 RIGHT TO FILE A COMPLAINT
+- If you believe your privacy rights have been violated, you may file a complaint with:
+  * HealthBridge Privacy Officer: privacy@healthbridge.example.com | (555) 800-7700
+  * U.S. Department of Health and Human Services (HHS) Office for Civil Rights: www.hhs.gov/ocr/privacy
+- Filing a complaint will not affect your care or access to our services.
+
+=============================================================
+SECTION 3: HOW WE USE AND DISCLOSE YOUR HEALTH INFORMATION
+=============================================================
+
+3.1 PERMITTED USES WITHOUT YOUR AUTHORIZATION
+
+Treatment:
+- We may share your health information with other providers involved in your care (physicians, nurses, specialists, labs, pharmacies) to coordinate your treatment.
+
+Payment:
+- We may use and disclose your information to bill your insurance company, process claims, and obtain payment for services rendered.
+
+Healthcare Operations:
+- We may use your information for quality improvement, care coordination, training, auditing, accreditation, and other administrative purposes.
+
+3.2 OTHER PERMITTED DISCLOSURES (without your authorization):
+- Public health reporting (e.g., communicable disease reporting to state or local health departments)
+- Required by law (court orders, subpoenas, law enforcement requests under specific legal conditions)
+- Health oversight activities (government inspections, audits, licensure investigations)
+- Workers' compensation programs
+- Serious threat to health or safety of the patient or public
+
+3.3 DISCLOSURES REQUIRING YOUR WRITTEN AUTHORIZATION
+- Marketing purposes
+- Sale of health information
+- Psychotherapy notes (with limited exceptions)
+- Research (unless through a formal IRB-approved waiver)
+- Any other use or disclosure not described in this document
+
+You may revoke your authorization in writing at any time, though this will not affect actions already taken.
+
+=============================================================
+SECTION 4: WHO CAN ACCESS YOUR HEALTH RECORDS
+=============================================================
+
+4.1 AUTHORIZED INTERNAL ACCESS
+Access to patient health records within HealthBridge is limited to:
+- Treating physicians, nurses, and care team members directly involved in your care
+- Administrative staff for billing and scheduling purposes
+- Quality improvement and compliance personnel
+- Senior clinical and operational leadership as required for oversight
+
+All HealthBridge employees receive HIPAA training and are bound by confidentiality agreements. Access is granted on a minimum necessary basis.
+
+4.2 ACCESS BY FAMILY MEMBERS OR CAREGIVERS
+- Family members do NOT automatically have access to your health records.
+- You may authorize a family member or caregiver by completing a HIPAA Authorization Release form (available at the front desk or on the Patient Portal).
+- For minors under 18: A parent or legal guardian typically has access to the minor's records, subject to state law exceptions (e.g., confidential reproductive health or substance abuse treatment records).
+
+4.3 PERSONAL REPRESENTATIVE
+- If you have a healthcare proxy, medical power of attorney, or legal guardian, that person may have access to your health information as defined by their legal authority.
+- Documentation of the representative relationship must be provided.
+
+=============================================================
+SECTION 5: HOW TO REQUEST YOUR MEDICAL RECORDS
+=============================================================
+
+5.1 METHODS TO REQUEST RECORDS
+- Online: Log in to the HealthBridge Patient Portal at www.healthbridgeportal.example.com and submit a records request
+- In Person: Visit the Medical Records office (Building A, Ground Floor, Suite G10) with photo ID
+- By Mail: Download and complete the Authorization for Release of Records form and mail to:
+  HealthBridge Medical Records Department
+  123 HealthBridge Drive, Suite G10
+  Anytown, USA 00000
+- By Fax: (555) 800-7800
+
+5.2 WHAT TO INCLUDE IN YOUR REQUEST
+- Full name and date of birth
+- Dates of service or date range you are requesting
+- Specific information needed (lab results, imaging, clinical notes, entire chart)
+- Where you would like records sent (to yourself, another provider, insurance company)
+- Signed authorization form
+
+5.3 FEES FOR RECORDS
+- Electronic records: Flat fee of $6.50 per request
+- Paper copies: $0.50–$1.00 per page
+- Imaging on CD/DVD: $10.00 per disc
+- Records provided for treatment continuity to another provider are typically provided at no charge
+
+=============================================================
+SECTION 6: BREACH NOTIFICATION POLICY
+=============================================================
+
+6.1 WHAT IS A BREACH?
+A breach is the unauthorized acquisition, access, use, or disclosure of protected health information (PHI) that compromises the security or privacy of the information.
+
+6.2 HOW HEALTHBRIDGE RESPONDS TO A BREACH
+In the event of a confirmed breach of your health information, HealthBridge will:
+
+Step 1 — Assessment (within 24–48 hours of discovery):
+- Immediately investigate the scope of the breach
+- Contain the breach to prevent further unauthorized access
+- Document all findings
+
+Step 2 — Notification to Affected Individuals (within 60 days):
+- Send written notification to all individuals whose information was affected
+- The notice will include: description of what happened, what information was involved, steps taken by HealthBridge, steps you can take to protect yourself, contact information
+
+Step 3 — Regulatory Reporting:
+- Report the breach to the U.S. Department of Health and Human Services (HHS) Office for Civil Rights
+- If the breach involves 500 or more individuals in a state, we will also notify prominent local media
+
+Step 4 — Remediation:
+- Implement corrective measures to prevent future breaches
+- Retrain staff as necessary
+- Update security policies and procedures
+
+6.3 REPORTING A SUSPECTED BREACH
+If you believe your health information has been improperly accessed or disclosed, contact:
+- Privacy Officer: privacy@healthbridge.example.com | (555) 800-7700
+- Anonymous reporting line: (555) 800-7777
+
+=============================================================
+SECTION 7: DATA SECURITY MEASURES
+=============================================================
+
+HealthBridge implements administrative, physical, and technical safeguards to protect your information:
+- All electronic health records are encrypted in transit and at rest
+- Multi-factor authentication required for all staff portal access
+- Role-based access control ensures staff can only access records relevant to their job
+- Regular security risk assessments and third-party audits
+- 24/7 security monitoring of IT systems
+- All business associates handling PHI must sign a Business Associate Agreement (BAA)
+
+For questions, contact the Privacy Office at (555) 800-7700 or privacy@healthbridge.example.com.

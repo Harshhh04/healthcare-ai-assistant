@@ -1,0 +1,42 @@
+# Healthcare AI Assistant — .gitignore
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Environment secrets (never commit)
+.env
+
+# ChromaDB persisted data (large binary files)
+vector_store/chroma.sqlite3
+vector_store/*/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# pytest cache
+.pytest_cache/
+.cache/
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# macOS
+.DS_Store
+
+# Logs
+*.log

@@ -1,0 +1,123 @@
+MEDICATION REFILL POLICY — HEALTHBRIDGE MEDICAL CENTER
+Pharmacy & Clinical Services Department | Effective January 2025
+(This document contains synthetic educational content only. No real patient information is included.)
+
+=============================================================
+SECTION 1: STANDARD REFILL PROCESS
+=============================================================
+
+HealthBridge offers multiple ways to request prescription refills:
+
+Option A — Patient Portal (Recommended):
+- Log in at www.healthbridgeportal.example.com
+- Navigate to "My Health" > "Medications" > "Request Refill"
+- Select the medication and preferred pharmacy, then submit
+
+Option B — Phone:
+- Call HealthBridge Pharmacy at (555) 800-3300
+- Provide: full name, date of birth, medication name and dosage, and prescriber's name
+- Hours: Monday–Friday 8 AM–7 PM; Saturday 9 AM–4 PM; Sunday Closed
+
+Option C — Mobile App:
+- Go to "Medications" and tap "Request Refill"
+
+Option D — At Your Appointment:
+- Ask your provider during any scheduled visit
+
+=============================================================
+SECTION 2: LEAD TIME REQUIRED
+=============================================================
+
+Standard Medications:
+- Request refills at least 5–7 business days before your supply runs out
+- HealthBridge processes standard requests within 1–3 business days
+
+Specialty Medications:
+- Biologics and infusion therapies require 10–14 business days' lead time
+- Prior authorization from insurance may add additional time
+
+Urgent Refill Requests:
+- If you have fewer than 3 days of medication remaining, call (555) 800-3300 and mark as urgent
+- Emergency supplies (3–7 days) may be dispensed at the pharmacist's discretion for non-controlled medications
+- No emergency supply is available for controlled substances
+
+=============================================================
+SECTION 3: CONTROLLED SUBSTANCE RULES
+=============================================================
+
+Definition: Controlled substances are DEA-classified medications with abuse potential (Schedules I–V), including opioids, stimulants, and some sedatives.
+
+Key Rules:
+- Controlled substances CANNOT be refilled by phone, voicemail, or email
+- Schedule II drugs require a new written or electronic prescription for each fill — no automatic refills
+- Schedules III–V allow up to 5 refills within 6 months of the original prescription
+- No early refills — prescriptions may be filled no more than 2 days before the calculated run-out date
+- HealthBridge participates in the state Prescription Drug Monitoring Program (PDMP)
+- Lost or stolen controlled substances are generally not replaced before the scheduled refill date
+
+Long-Term Monitoring:
+- Patients on long-term controlled substance therapy may be required to:
+  * Sign a controlled substance treatment agreement
+  * Attend regular monitoring visits (urine drug screening, pill counts)
+
+=============================================================
+SECTION 4: HOW TO CONTACT THE PHARMACY
+=============================================================
+
+HealthBridge Pharmacy:
+- Phone: (555) 800-3300
+- Fax (for providers): (555) 800-3399
+- Email: pharmacy@healthbridge.example.com (non-urgent questions only)
+- Location: Building A, Ground Floor, Suite G05
+- Hours: Monday–Friday 8 AM–7 PM | Saturday 9 AM–4 PM | Sunday Closed
+
+External Pharmacy Transfers:
+- We can send your prescription electronically to any external pharmacy (CVS, Walgreens, Rite Aid, etc.)
+- Provide the pharmacy name, address, and phone number when requesting
+
+Mail-Order Pharmacy:
+- Offers 90-day supply for maintenance medications at reduced co-pay
+- Contact your insurance to confirm mail-order benefits
+- Allow 7–10 business days for delivery
+
+=============================================================
+SECTION 5: TELEHEALTH REFILL ELIGIBILITY
+=============================================================
+
+Eligible for Telehealth Refill:
+- Maintenance medications for chronic conditions (blood pressure, diabetes, cholesterol, thyroid)
+- Preventive medications (vitamins, contraceptives)
+- Allergy medications and inhalers (stable, well-controlled conditions)
+- Non-narcotic pain medications for stable chronic pain
+- Non-controlled antidepressants and anxiolytics
+
+NOT Eligible for Telehealth Refill:
+- Schedule II controlled substances (in-person prescribing required by federal law, with limited exceptions)
+- Medications requiring recent laboratory tests (e.g., warfarin without recent INR)
+- New medications never previously prescribed
+- Any medication requiring an in-person physical examination
+
+How to Schedule a Telehealth Refill Appointment:
+- Book via the Patient Portal or call (555) 800-2400
+- Refill appointments are typically 10–15 minutes
+- Prescriptions are sent electronically to your pharmacy after the visit
+- Allow 1–2 business days for pharmacy processing
+- Self-pay rate: $45 flat fee; most insurance plans cover telehealth at standard co-pay
+
+=============================================================
+SECTION 6: AUTOMATIC REFILL ENROLLMENT
+=============================================================
+
+Eligibility:
+- Available for stable, long-term maintenance medications (non-controlled)
+- Not available for controlled substances, specialty medications, or medications requiring lab monitoring
+
+Enrollment:
+- Enroll via the Patient Portal under "Medications" > "Manage Refills" > "Enable Auto-Refill"
+- Or ask your pharmacist or provider to enroll you
+- You will receive a notification when your medication is ready for pickup
+
+Cancellation:
+- Cancel at any time via the Patient Portal or by calling (555) 800-3300
+
+For medication refill questions, contact the Pharmacy at (555) 800-3300.
